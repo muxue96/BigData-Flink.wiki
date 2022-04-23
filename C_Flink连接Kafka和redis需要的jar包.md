@@ -1,0 +1,9 @@
+```jsx
+commons-pool2-2.3.jar
+flink-connector-kafka_2.11-1.10.2.jar
+flink-connector-kafka-base_2.11-1.10.2.jar
+flink-connector-redis_2.11-1.0.jar
+jedis-2.8.0.jar
+kafka-clients-2.2.0.jar
+找到这几个包放到flink的lib目录下
+```

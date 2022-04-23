@@ -138,7 +138,7 @@ class MySensorReading() extends SourceFunction[SensorReading]{
 }
 ```
 
-[MySourceFunction.scala](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bc2bf463-4395-49a2-b435-fb8fefdaefc6/MySourceFunction.scala)
+[MySourceFunction.scala](https://github.com/muxue96/BigData-Flink/blob/281812cce97ec62c7ca32341e230abf3d6eeadb5/%E4%BB%A3%E7%A0%81/MySourceFunction.scala)
 
 ---
 

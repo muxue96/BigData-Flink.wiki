@@ -154,7 +154,7 @@ val datastream = stream.keyBy(0).countWindow(15，5)
 每条数据到来就进行计算，保持一个简单的状态
 ReduceFunction, AggregateFunction
 
-全窗口函数（full window functions）:
+全窗口函数（full window functions）：
 先把窗口所有数据收集起来，等到计算的时候会遍历所有数据
 ProcessWindowFunction
 ```
